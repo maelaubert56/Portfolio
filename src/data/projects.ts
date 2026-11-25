@@ -2,6 +2,21 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    id: "bandtray",
+    name: "Bandtray",
+    technologies: ["Next.js", "TypeScript", "Fastify", "PostgreSQL", "Drizzle ORM", "Docker"],
+    images: [
+      "/images/projects/bandtray/1.webp",
+      "/images/projects/bandtray/2.webp",
+      "/images/projects/bandtray/3.webp",
+      "/images/projects/bandtray/4.webp",
+    ],
+    imageFit: "contain",
+    liveUrl: "https://bandtray.com/",
+    appUrl: "https://app.bandtray.com/",
+    featured: true,
+  },
+  {
     id: "sonat-ai",
     name: "Sonat AI",
     technologies: [

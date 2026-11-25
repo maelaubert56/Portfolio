@@ -1,4 +1,8 @@
 {
+  "bandtray": {
+    "shortDescription": "Un espace collaboratif pour les groupes de musique, avec répertoire, setlists, planning des répétitions et photos de concert.",
+    "longDescription": "Bandtray accompagne les groupes de la répétition à la scène. Les musiciens partagent leurs morceaux, partitions et pistes audio, préparent leurs setlists et choisissent leurs créneaux de répétition en fonction des disponibilités de chacun. Chaque groupe dispose aussi d’un espace pour ses photos, vidéos et documents, ainsi que d’un site vitrine pour présenter ses concerts et recevoir des demandes de devis."
+  },
   "sonat-ai": {
     "shortDescription": "App musicale IA qui sépare les stems, génère les accords et partitions depuis n'importe quel morceau.",
     "longDescription": "Application musicale propulsée par l'intelligence artificielle. Sonat AI permet de séparer les pistes audio (stems) d'un morceau, de générer automatiquement les accords et les partitions. Pipeline de traitement audio avec BullMQ et Redis, modèle IA Demucs pour la séparation de sources."

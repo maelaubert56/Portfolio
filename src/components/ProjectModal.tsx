@@ -70,7 +70,8 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
           <GlassCard
             hover={false}
             layoutId={`project-${project.id}`}
-            className="relative z-10 w-full max-w-2xl max-h-[85vh] overflow-y-auto p-0"
+            className="relative z-10 w-full max-w-2xl max-h-[85vh] p-0"
+            style={{ overflowY: "auto" }}
             role="dialog"
             aria-modal="true"
             aria-label={project.name}
@@ -91,7 +92,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                       src={project.images[currentImage]}
                       alt={`${project.name} — ${currentImage + 1}/${project.images.length}`}
                       fill
-                      className="object-cover"
+                      className={project.imageFit === "contain" ? "object-contain" : "object-cover"}
                     />
                   </motion.div>
                 </AnimatePresence>
@@ -170,7 +171,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                 ))}
               </div>
 
-              <div className="mt-6 flex gap-3">
+              <div className="mt-6 flex flex-wrap gap-3">
                 {project.githubUrl && (
                   <a
                     href={project.githubUrl}
@@ -182,17 +183,21 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                     GitHub
                   </a>
                 )}
-                {project.liveUrl && (
+                {[
+                  { href: project.liveUrl, label: t.projects.viewSite },
+                  { href: project.appUrl, label: t.projects.openApp },
+                ].map(({ href, label }) => href && (
                   <a
-                    href={project.liveUrl}
+                    key={label}
+                    href={href}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full border border-glass-border bg-glass-bg px-5 py-2.5 text-sm font-medium text-text-primary backdrop-blur-sm transition-colors hover:bg-white/70"
                   >
                     <ExternalLink size={16} />
-                    {t.projects.viewSite}
+                    {label}
                   </a>
-                )}
+                ))}
               </div>
             </div>
           </GlassCard>

@@ -1,4 +1,8 @@
 {
+  "bandtray": {
+    "shortDescription": "A shared workspace for bands to manage their repertoire, setlists, rehearsal schedules and gig photos.",
+    "longDescription": "Bandtray helps bands organize everything from rehearsal to the stage. Musicians can share songs, sheet music and audio tracks, build setlists and schedule rehearsals around everyone’s availability. Each band also gets a space for photos, videos and documents, along with a public website to promote gigs and receive booking inquiries."
+  },
   "sonat-ai": {
     "shortDescription": "AI-powered music app that separates stems, generates chords and sheet music from any track.",
     "longDescription": "AI-powered music application. Sonat AI separates audio tracks (stems) from a song and automatically generates chords and sheet music. Audio processing pipeline with BullMQ and Redis, Demucs AI model for source separation."

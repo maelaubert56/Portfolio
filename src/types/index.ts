@@ -5,8 +5,10 @@ export interface Project {
   longDescription?: string;
   technologies: string[];
   images: string[];
+  imageFit?: "contain";
   githubUrl?: string;
   liveUrl?: string;
+  appUrl?: string;
   featured?: boolean;
   createdAt?: string;
 }
